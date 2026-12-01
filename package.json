@@ -50,7 +50,7 @@
   },
   "dependencies": {
     "@playwright/test": "^1.65.1",
-    "commander": "^15.0.0",
+    "commander": "^15.1.0",
     "express": "^5.2.1",
     "multer": "^2.5.0",
     "react": "^19.2.7",

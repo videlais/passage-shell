@@ -18,7 +18,20 @@
     "all": "npm run lint && npm run test"
   },
   "overrides": {
-    "argparse": "^2.0.1"
+    "argparse": "^2.0.1",
+    "test-exclude": {
+      "glob": "14.0.8",
+      "minimatch": "11.0.10"
+    },
+    "@jest/reporters": {
+      "glob": "14.0.8"
+    },
+    "jest-config": {
+      "glob": "14.0.8"
+    },
+    "jest-runtime": {
+      "glob": "14.0.8"
+    }
   },
   "repository": {
     "type": "git",

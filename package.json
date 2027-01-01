@@ -53,7 +53,7 @@
     "@babel/preset-env": "^8.1.4",
     "@eslint/js": "^10.0.1",
     "@vitejs/plugin-react": "^6.4.0",
-    "electron": "^45.5.0",
+    "electron": "^45.8.2",
     "eslint": "^10.17.0",
     "eslint-plugin-jsdoc": "^65.10.4",
     "globals": "^17.14.0",
